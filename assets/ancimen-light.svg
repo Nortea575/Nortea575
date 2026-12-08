@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" width="1440" height="420" role="img" aria-labelledby="title">
+  <title id="title">Ancimen.</title>
+  <defs>
+    <clipPath id="frame"><rect width="1440" height="420" rx="24"/></clipPath>
+    <pattern id="minor" x="720" y="210" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M .5 42 V .5 H 42" fill="none" stroke="#454d31" stroke-opacity=".12"/>
+    </pattern>
+    <pattern id="major" x="720" y="210" width="168" height="168" patternUnits="userSpaceOnUse">
+      <path d="M .5 168 V .5 H 168" fill="none" stroke="#454d31" stroke-opacity=".13"/>
+    </pattern>
+    <radialGradient id="field" cx=".5" cy=".5" r=".5">
+      <stop stop-color="#a2af66" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#a2af66" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .particle { animation: drift var(--time) linear var(--phase) infinite; }
+      .field { animation: breathe 18s ease-in-out -4s infinite alternate; }
+    }
+    @keyframes drift {
+      from { opacity: 0; transform: translate(0,0); }
+      18%, 72% { opacity: var(--alpha); }
+      to { opacity: 0; transform: translate(var(--dx),var(--dy)); }
+    }
+    @keyframes breathe {
+      from { opacity: .67; transform: translate(-22px,3px); }
+      to { opacity: 1; transform: translate(60px,-22px); }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1440" height="420" fill="#f5f6f3"/>
+    <ellipse class="field" cx="1123" cy="327" rx="1035" ry="375" fill="url(#field)"/>
+    <rect width="1440" height="420" fill="url(#minor)"/>
+    <rect width="1440" height="420" fill="url(#major)"/>
+    <g fill="#66734a">
+    <circle class="particle" cx="130" cy="110" r="2.5" opacity="0.49" style="--dx:22px;--dy:-55px;--time:27s;--phase:-9s;--alpha:0.49"/>
+    <circle class="particle" cx="397" cy="74" r="2.5" opacity="0.4" style="--dx:-19px;--dy:-43px;--time:34s;--phase:-17s;--alpha:0.4"/>
+    <circle class="particle" cx="670" cy="62" r="3" opacity="0.49" style="--dx:23px;--dy:-55px;--time:27s;--phase:-6s;--alpha:0.49"/>
+    <circle class="particle" cx="1240" cy="100" r="3.6" opacity="0.7" style="--dx:28px;--dy:-71px;--time:30s;--phase:-15s;--alpha:0.7"/>
+    <circle class="particle" cx="215" cy="332" r="2.8" opacity="0.49" style="--dx:22px;--dy:-55px;--time:27s;--phase:-20s;--alpha:0.49"/>
+    <circle class="particle" cx="440" cy="374" r="2.5" opacity="0.39" style="--dx:-19px;--dy:-43px;--time:34s;--phase:-8s;--alpha:0.39"/>
+    <circle class="particle" cx="752" cy="388" r="2.6" opacity="0.49" style="--dx:22px;--dy:-55px;--time:27s;--phase:-11s;--alpha:0.49"/>
+    <circle class="particle" cx="1023" cy="381" r="3.3" opacity="0.68" style="--dx:28px;--dy:-71px;--time:30s;--phase:-14s;--alpha:0.68"/>
+    <circle class="particle" cx="1306" cy="360" r="3.4" opacity="0.58" style="--dx:22px;--dy:-55px;--time:27s;--phase:-14s;--alpha:0.58"/>
+    <circle class="particle" cx="1370" cy="267" r="2.4" opacity="0.39" style="--dx:-19px;--dy:-43px;--time:34s;--phase:-11s;--alpha:0.39"/>
+    <circle class="particle" cx="65" cy="249" r="2.7" opacity="0.49" style="--dx:22px;--dy:-55px;--time:27s;--phase:-10s;--alpha:0.49"/>
+    <circle class="particle" cx="1140" cy="61" r="2.5" opacity="0.61" style="--dx:28px;--dy:-71px;--time:30s;--phase:-15s;--alpha:0.61"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1439" height="419" rx="23.5" fill="none" stroke="#d9ded6"/>
+  <path fill="#191b15" transform="translate(196.620,298.000) scale(0.26,-0.26)" d="M18 0 202 700H432L616 0H480L442 154H192L154 0ZM223 276H411L326 617H308Z"/>
+  <path fill="#191b15" transform="translate(347.160,298.000) scale(0.26,-0.26)" d="M70 0V496H194V431H212Q224 457 257.0 480.5Q290 504 357 504Q415 504 458.5 477.5Q502 451 526.0 404.5Q550 358 550 296V0H424V286Q424 342 396.5 370.0Q369 398 318 398Q260 398 228.0 359.5Q196 321 196 252V0Z"/>
+  <path fill="#191b15" transform="translate(493.020,298.000) scale(0.26,-0.26)" d="M303 -14Q231 -14 172.5 16.0Q114 46 80.0 103.0Q46 160 46 241V255Q46 336 80.0 393.0Q114 450 172.5 480.0Q231 510 303 510Q374 510 425.0 485.0Q476 460 507.5 416.5Q539 373 549 318L427 292Q423 322 409.0 346.0Q395 370 369.5 384.0Q344 398 306 398Q268 398 237.5 381.5Q207 365 189.5 332.5Q172 300 172 253V243Q172 196 189.5 163.5Q207 131 237.5 114.5Q268 98 306 98Q363 98 392.5 127.5Q422 157 430 205L552 176Q539 123 507.5 79.5Q476 36 425.0 11.0Q374 -14 303 -14Z"/>
+  <path fill="#191b15" transform="translate(631.080,298.000) scale(0.26,-0.26)" d="M70 0V496H196V0ZM133 554Q99 554 75.5 576.0Q52 598 52 634Q52 670 75.5 692.0Q99 714 133 714Q168 714 191.0 692.0Q214 670 214 634Q214 598 191.0 576.0Q168 554 133 554Z"/>
+  <path fill="#191b15" transform="translate(685.940,298.000) scale(0.26,-0.26)" d="M70 0V496H194V442H212Q225 467 255.0 485.5Q285 504 334 504Q387 504 419.0 483.5Q451 463 468 430H486Q503 462 534.0 483.0Q565 504 622 504Q668 504 705.5 484.5Q743 465 765.5 425.5Q788 386 788 326V0H662V317Q662 358 641.0 378.5Q620 399 582 399Q539 399 515.5 371.5Q492 344 492 293V0H366V317Q366 358 345.0 378.5Q324 399 286 399Q243 399 219.5 371.5Q196 344 196 293V0Z"/>
+  <path fill="#191b15" transform="translate(893.680,298.000) scale(0.26,-0.26)" d="M296 -14Q222 -14 165.5 17.5Q109 49 77.5 106.5Q46 164 46 242V254Q46 332 77.0 389.5Q108 447 164.0 478.5Q220 510 294 510Q367 510 421.0 477.5Q475 445 505.0 387.5Q535 330 535 254V211H174Q176 160 212.0 128.0Q248 96 300 96Q353 96 378.0 119.0Q403 142 416 170L519 116Q505 90 478.5 59.5Q452 29 408.0 7.5Q364 -14 296 -14ZM175 305H407Q403 348 372.5 374.0Q342 400 293 400Q242 400 212.0 374.0Q182 348 175 305Z"/>
+  <path fill="#191b15" transform="translate(1029.400,298.000) scale(0.26,-0.26)" d="M70 0V496H194V431H212Q224 457 257.0 480.5Q290 504 357 504Q415 504 458.5 477.5Q502 451 526.0 404.5Q550 358 550 296V0H424V286Q424 342 396.5 370.0Q369 398 318 398Q260 398 228.0 359.5Q196 321 196 252V0Z"/>
+  <path fill="#d9fb06" stroke="#455600" stroke-width="1.2" vector-effect="non-scaling-stroke" transform="translate(1175.260,298.000) scale(0.26,-0.26)" d="M149.5 -14Q109 -14 81.5 12.731707317073173Q54 39.463414634146346 54 81.23170731707317Q54 123 81.5 149.5Q109 176 149.5 176Q190 176 217.0 149.2682926829268Q244 122.53658536585365 244 80.76829268292683Q244 39 217.0 12.5Q190 -14 149.5 -14Z"/>
+</svg>
