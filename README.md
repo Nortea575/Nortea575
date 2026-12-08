@@ -6,7 +6,7 @@
   </picture>
 </a>
 
-我是**溪梦客（Ancimen）**，在做桌面工具和界面设计。
+我是Ancimen，在做桌面工具和界面设计。
 
 [个人站 ↗](https://ancimen.top/) · [设计 ↗](https://ancimen.top/designs) · [支持作者 ↗](https://ancimen.top/support)
 
