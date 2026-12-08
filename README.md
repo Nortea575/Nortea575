@@ -1,5 +1,7 @@
 <a href="https://ancimen.top/">
   <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nortea575/Nortea575/main/assets/profile-dark.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Nortea575/Nortea575/main/assets/profile-light.png">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nortea575/Nortea575/main/assets/ancimen-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nortea575/Nortea575/main/assets/ancimen-light.svg">
     <img alt="Ancimen. · 访问个人站" src="https://raw.githubusercontent.com/Nortea575/Nortea575/main/assets/profile-light.png" width="100%">
@@ -18,7 +20,7 @@
 
 给 Windows 上的 Codex 桌面版换肤。可以可视化制作和预览皮肤，也可以在皮肤市场浏览与分享。
 
-**[下载 SkinManager ↗](https://github.com/Nortea575/SkinManager/releases/latest)** · [浏览皮肤市场 ↗](https://ancimen.top/market) · [查看源码](https://github.com/Nortea575/SkinManager)
+**[下载 SkinManager ↗](https://github.com/Nortea575/SkinManager/releases/latest)** · [浏览皮肤市场 ↗](https://ancimen.top/market) · [源码](https://github.com/Nortea575/SkinManager)
 
 <a href="https://github.com/Nortea575/SkinManager">
   <picture>
