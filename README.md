@@ -16,7 +16,9 @@
   <a href="https://ancimen.top/market"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nortea575/Nortea575/main/assets/market-dark.png"><img alt="皮肤市场" src="https://raw.githubusercontent.com/Nortea575/Nortea575/main/assets/market-light.png" width="99" height="36"></picture></a>&nbsp;<a href="https://ancimen.top/support"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nortea575/Nortea575/main/assets/support-dark.png"><img alt="支持作者" src="https://raw.githubusercontent.com/Nortea575/Nortea575/main/assets/support-light.png" width="99" height="36"></picture></a>
 </p>
 
-## SkinManager
+## 桌面应用
+
+### [SkinManager](https://github.com/Nortea575/SkinManager)
 
 给 Windows 上的 Codex 桌面版换肤。可以可视化制作和预览皮肤，也可以在皮肤市场浏览与分享。
 
@@ -30,7 +32,10 @@
   </picture>
 </a>
 
-## 其他项目
+### [MailManager](https://github.com/Nortea575/MailManager)
 
-- [MailManager](https://github.com/Nortea575/MailManager) · Windows 多邮箱客户端，在同一个收件箱管理多个账号。
-- [PortBridge](https://github.com/Nortea575/PortBridge) · Windows 图形化 SSH 转发工具，支持端口映射与托盘运行。
+Windows 多邮箱客户端，在同一个收件箱管理多个账号。
+
+### [PortBridge](https://github.com/Nortea575/PortBridge)
+
+Windows 图形化 SSH 转发工具，支持端口映射与托盘运行。
